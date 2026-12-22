@@ -1,10 +1,10 @@
 OC.L10N.register(
     "notifications",
     {
-    "Notifications" : "Notifieringar",
-    "No notifications" : "Inga notifieringar",
+    "Notifications" : "Aviseringar",
+    "No notifications" : "Inga aviseringar",
     "Dismiss" : "Avfärda",
-    "Admin notifications" : "Admin notifieringar",
+    "Admin notifications" : "Administratörsaviseringar",
     "Unknown user session. It is not possible to set the option" : "Okänd användarsession. Det går inte att ange alternativet",
     "Option not supported" : "Alternativet stöds inte",
     "Saved" : "Sparad",
